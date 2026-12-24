@@ -1,0 +1,138 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6002 >>
+stream
+0.06 0.16 0.24 rg BT /F2 22 Tf 39 793.89 Td (JULIÁN AROSTEGUICHAR) Tj ET
+0 0.36 0.35 rg BT /F2 12 Tf 39 772.89 Td (Data & Business Intelligence Analyst  |  Python, SQL & Power BI) Tj ET
+0.11 0.16 0.21 rg BT /F1 10 Tf 39 751.89 Td (Buenos Aires, Argentina) Tj ET
+0 0.36 0.35 rg BT /F1 10 Tf 169 751.89 Td (julianarosteguichar@gmail.com) Tj ET
+0 0.36 0.35 RG .45 w 169 750.29 m 309.0 750.29 l S
+0 0.36 0.35 rg BT /F1 10 Tf 354 751.89 Td (LinkedIn) Tj ET
+0 0.36 0.35 RG .45 w 354 750.29 m 392.0 750.29 l S
+0 0.36 0.35 rg BT /F1 10 Tf 421 751.89 Td (GitHub) Tj ET
+0 0.36 0.35 RG .45 w 421 750.29 m 452.2 750.29 l S
+0 0.36 0.35 rg BT /F1 10 Tf 489 751.89 Td (Portfolio) Tj ET
+0 0.36 0.35 RG .45 w 489 750.29 m 525.8 750.29 l S
+0 0.36 0.35 rg BT /F2 11 Tf 39 724.89 Td (PROFILE) Tj ET
+.72 .83 .84 RG .65 w 95.6 728.89 m 556 728.89 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 706.89 Td (I automate price, inventory and financing analysis for about 20 corporate clients. I use Python and SQL to turn) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 692.89 Td (data from multiple sources into dashboards that help commercial teams compare offers and track market) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 678.89 Td (changes.) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 654.89 Td (WORK EXPERIENCE) Tj ET
+.72 .83 .84 RG .65 w 156.5 658.89 m 556 658.89 l S
+0.06 0.16 0.24 rg BT /F2 11.5 Tf 39 636.89 Td (Python Developer & Business Intelligence Analyst) Tj ET
+0.11 0.16 0.21 rg BT /F2 10 Tf 465.0 636.89 Td (Dec 2016 – present) Tj ET
+0 0.36 0.35 rg BT /F2 10.5 Tf 39 620.89 Td (MRT Market & Research Technology \(MRT Services\)) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 602.89 Td (•) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 602.89 Td (I process 30,000 to 50,000 product records daily, standardizing brands and models to match comparable) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 588.89 Td (offers and detect inconsistencies before reporting.) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 571.89 Td (•) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 571.89 Td (I automated data extraction, cleaning and loading with Python, pandas and SQL. I integrate APIs, websites,) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 557.89 Td (Excel spreadsheets and MySQL databases.) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 540.89 Td (•) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 540.89 Td (I build dashboards and define metrics to track changes in prices, availability and payment terms by product) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 526.89 Td (and retailer.) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 509.89 Td (•) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 509.89 Td (I prioritize client requests, investigate data loading issues and maintain automated reporting workflows.) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 482.89 Td (PROJECTS  ·  SYNTHETIC DATA) Tj ET
+.72 .83 .84 RG .65 w 218.775 486.89 m 556 486.89 l S
+0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 460.89 Td (Sales & profitability | Power BI) Tj ET
+0 0.36 0.35 rg BT /F2 10 Tf 438.1 460.89 Td (GitHub · Power BI \(.pbix\)) Tj ET
+0 0.36 0.35 RG .45 w 438.1 459.28999999999996 m 556.0 459.28999999999996 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 444.89 Td (I built a star schema with 21 DAX measures. Marketplace sales grew 30.4% while contribution fell 23.3%. The) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 430.89 Td (report breaks down discounts, direct costs and commissions.) Tj ET
+0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 406.89 Td (Fintech Analytics) Tj ET
+0 0.36 0.35 rg BT /F2 10 Tf 382.2 406.89 Td (fintech-analytics-julian.streamlit.app) Tj ET
+0 0.36 0.35 RG .45 w 382.2 405.28999999999996 m 556.0 405.28999999999996 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 390.89 Td (I simulated 100,000 payment attempts. SQL reconciliation flags 1,797 payments with missing, duplicate or) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 376.89 Td (incorrect settlements for individual review.) Tj ET
+0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 352.89 Td (Retail Intelligence Platform) Tj ET
+0 0.36 0.35 rg BT /F2 10 Tf 437.3 352.89 Td (retail-julian.streamlit.app) Tj ET
+0 0.36 0.35 RG .45 w 437.3 351.28999999999996 m 556.0 351.28999999999996 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 336.89 Td (I developed an incremental ETL pipeline to compare 30 days of prices by model and retailer, with quality) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 322.89 Td (checks, run tracking and Excel exports.) Tj ET
+0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 298.89 Td (AI Data Assistant) Tj ET
+0 0.36 0.35 rg BT /F2 10 Tf 429.0 298.89 Td (ai-data-julian.streamlit.app) Tj ET
+0 0.36 0.35 RG .45 w 429.0 297.28999999999996 m 556.0 297.28999999999996 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 282.89 Td (I created an assistant that maps a catalog of business questions to read-only SQL queries, validates their) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 268.89 Td (structure and displays results in tables and charts.) Tj ET
+0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 244.89 Td (Price comparison tool) Tj ET
+0 0.36 0.35 rg BT /F2 10 Tf 425.6 244.89 Td (precios-julian.streamlit.app) Tj ET
+0 0.36 0.35 RG .45 w 425.6 243.29 m 556.0 243.29 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 228.89 Td (I designed matching rules to compare prices, stock and installments across three retailers by brand and model,) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 214.89 Td (flagging ambiguous matches for review.) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 186.89 Td (TECHNICAL SKILLS) Tj ET
+.72 .83 .84 RG .65 w 153.396875 190.89 m 556 190.89 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 168.89 Td (Python, SQL, Pandas, NumPy, MySQL, SQLite, APIs REST, ETL, Excel, Power BI, DAX, Streamlit, Plotly, Git,) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 154.89 Td (Pytest) Tj ET
+0 0.36 0.35 rg BT /F2 11 Tf 39 129.89 Td (EDUCATION & LANGUAGES) Tj ET
+.72 .83 .84 RG .65 w 197.3875 133.89 m 556 133.89 l S
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 109.88999999999999 Td (Multimedia Design · Escuela Da Vinci) Tj ET
+0.11 0.16 0.21 rg BT /F1 10.4 Tf 381.7 109.88999999999999 Td (Native Spanish · Intermediate English) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [167 748.89 311.0 761.89] /Border [0 0 0] /A << /S /URI /URI (mailto:julianarosteguichar@gmail.com) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [352 748.89 394.0 761.89] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/julianarosteguichar/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [419 748.89 454.2 761.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/julianarosteguichar-cell) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [487 748.89 527.8 761.89] /Border [0 0 0] /A << /S /URI /URI (https://julianarosteguichar-cell.github.io/en.html) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [436.1 457.89 558.0 470.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/julianarosteguichar-cell/ventas-powerbi) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [380.2 403.89 558.0 416.89] /Border [0 0 0] /A << /S /URI /URI (https://fintech-analytics-julian.streamlit.app/) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [435.3 349.89 558.0 362.89] /Border [0 0 0] /A << /S /URI /URI (https://retail-julian.streamlit.app/) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [427.0 295.89 558.0 308.89] /Border [0 0 0] /A << /S /URI /URI (https://ai-data-julian.streamlit.app/) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [423.6 241.89 558.0 254.89] /Border [0 0 0] /A << /S /URI /URI (https://precios-julian.streamlit.app/) >> >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000327 00000 n 
+0000000424 00000 n 
+0000000526 00000 n 
+0000006580 00000 n 
+0000006738 00000 n 
+0000006908 00000 n 
+0000007073 00000 n 
+0000007246 00000 n 
+0000007429 00000 n 
+0000007601 00000 n 
+0000007762 00000 n 
+0000007924 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+8086
+%%EOF
