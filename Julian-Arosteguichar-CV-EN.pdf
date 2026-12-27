@@ -1,138 +1,203 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] /Contents 6 0 R >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:julianarosteguichar@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 163 722 295.6485 734.5 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/julianarosteguichar/)
+>> /Border [ 0 0 0 ] /Rect [ 354 722 389.91 734.5 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 6002 >>
-stream
-0.06 0.16 0.24 rg BT /F2 22 Tf 39 793.89 Td (JULIÁN AROSTEGUICHAR) Tj ET
-0 0.36 0.35 rg BT /F2 12 Tf 39 772.89 Td (Data & Business Intelligence Analyst  |  Python, SQL & Power BI) Tj ET
-0.11 0.16 0.21 rg BT /F1 10 Tf 39 751.89 Td (Buenos Aires, Argentina) Tj ET
-0 0.36 0.35 rg BT /F1 10 Tf 169 751.89 Td (julianarosteguichar@gmail.com) Tj ET
-0 0.36 0.35 RG .45 w 169 750.29 m 309.0 750.29 l S
-0 0.36 0.35 rg BT /F1 10 Tf 354 751.89 Td (LinkedIn) Tj ET
-0 0.36 0.35 RG .45 w 354 750.29 m 392.0 750.29 l S
-0 0.36 0.35 rg BT /F1 10 Tf 421 751.89 Td (GitHub) Tj ET
-0 0.36 0.35 RG .45 w 421 750.29 m 452.2 750.29 l S
-0 0.36 0.35 rg BT /F1 10 Tf 489 751.89 Td (Portfolio) Tj ET
-0 0.36 0.35 RG .45 w 489 750.29 m 525.8 750.29 l S
-0 0.36 0.35 rg BT /F2 11 Tf 39 724.89 Td (PROFILE) Tj ET
-.72 .83 .84 RG .65 w 95.6 728.89 m 556 728.89 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 706.89 Td (I automate price, inventory and financing analysis for about 20 corporate clients. I use Python and SQL to turn) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 692.89 Td (data from multiple sources into dashboards that help commercial teams compare offers and track market) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 678.89 Td (changes.) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 654.89 Td (WORK EXPERIENCE) Tj ET
-.72 .83 .84 RG .65 w 156.5 658.89 m 556 658.89 l S
-0.06 0.16 0.24 rg BT /F2 11.5 Tf 39 636.89 Td (Python Developer & Business Intelligence Analyst) Tj ET
-0.11 0.16 0.21 rg BT /F2 10 Tf 465.0 636.89 Td (Dec 2016 – present) Tj ET
-0 0.36 0.35 rg BT /F2 10.5 Tf 39 620.89 Td (MRT Market & Research Technology \(MRT Services\)) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 602.89 Td (•) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 602.89 Td (I process 30,000 to 50,000 product records daily, standardizing brands and models to match comparable) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 588.89 Td (offers and detect inconsistencies before reporting.) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 571.89 Td (•) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 571.89 Td (I automated data extraction, cleaning and loading with Python, pandas and SQL. I integrate APIs, websites,) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 557.89 Td (Excel spreadsheets and MySQL databases.) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 540.89 Td (•) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 540.89 Td (I build dashboards and define metrics to track changes in prices, availability and payment terms by product) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 526.89 Td (and retailer.) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 509.89 Td (•) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 51 509.89 Td (I prioritize client requests, investigate data loading issues and maintain automated reporting workflows.) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 482.89 Td (PROJECTS  ·  SYNTHETIC DATA) Tj ET
-.72 .83 .84 RG .65 w 218.775 486.89 m 556 486.89 l S
-0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 460.89 Td (Sales & profitability | Power BI) Tj ET
-0 0.36 0.35 rg BT /F2 10 Tf 438.1 460.89 Td (GitHub · Power BI \(.pbix\)) Tj ET
-0 0.36 0.35 RG .45 w 438.1 459.28999999999996 m 556.0 459.28999999999996 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 444.89 Td (I built a star schema with 21 DAX measures. Marketplace sales grew 30.4% while contribution fell 23.3%. The) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 430.89 Td (report breaks down discounts, direct costs and commissions.) Tj ET
-0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 406.89 Td (Fintech Analytics) Tj ET
-0 0.36 0.35 rg BT /F2 10 Tf 382.2 406.89 Td (fintech-analytics-julian.streamlit.app) Tj ET
-0 0.36 0.35 RG .45 w 382.2 405.28999999999996 m 556.0 405.28999999999996 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 390.89 Td (I simulated 100,000 payment attempts. SQL reconciliation flags 1,797 payments with missing, duplicate or) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 376.89 Td (incorrect settlements for individual review.) Tj ET
-0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 352.89 Td (Retail Intelligence Platform) Tj ET
-0 0.36 0.35 rg BT /F2 10 Tf 437.3 352.89 Td (retail-julian.streamlit.app) Tj ET
-0 0.36 0.35 RG .45 w 437.3 351.28999999999996 m 556.0 351.28999999999996 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 336.89 Td (I developed an incremental ETL pipeline to compare 30 days of prices by model and retailer, with quality) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 322.89 Td (checks, run tracking and Excel exports.) Tj ET
-0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 298.89 Td (AI Data Assistant) Tj ET
-0 0.36 0.35 rg BT /F2 10 Tf 429.0 298.89 Td (ai-data-julian.streamlit.app) Tj ET
-0 0.36 0.35 RG .45 w 429.0 297.28999999999996 m 556.0 297.28999999999996 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 282.89 Td (I created an assistant that maps a catalog of business questions to read-only SQL queries, validates their) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 268.89 Td (structure and displays results in tables and charts.) Tj ET
-0.06 0.16 0.24 rg BT /F2 11.3 Tf 39 244.89 Td (Price comparison tool) Tj ET
-0 0.36 0.35 rg BT /F2 10 Tf 425.6 244.89 Td (precios-julian.streamlit.app) Tj ET
-0 0.36 0.35 RG .45 w 425.6 243.29 m 556.0 243.29 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 228.89 Td (I designed matching rules to compare prices, stock and installments across three retailers by brand and model,) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 214.89 Td (flagging ambiguous matches for review.) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 186.89 Td (TECHNICAL SKILLS) Tj ET
-.72 .83 .84 RG .65 w 153.396875 190.89 m 556 190.89 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 168.89 Td (Python, SQL, Pandas, NumPy, MySQL, SQLite, APIs REST, ETL, Excel, Power BI, DAX, Streamlit, Plotly, Git,) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 154.89 Td (Pytest) Tj ET
-0 0.36 0.35 rg BT /F2 11 Tf 39 129.89 Td (EDUCATION & LANGUAGES) Tj ET
-.72 .83 .84 RG .65 w 197.3875 133.89 m 556 133.89 l S
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 39 109.88999999999999 Td (Multimedia Design · Escuela Da Vinci) Tj ET
-0.11 0.16 0.21 rg BT /F1 10.4 Tf 381.7 109.88999999999999 Td (Native Spanish · Intermediate English) Tj ET
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/julianarosteguichar-cell)
+>> /Border [ 0 0 0 ] /Rect [ 425 722 454.564 734.5 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [167 748.89 311.0 761.89] /Border [0 0 0] /A << /S /URI /URI (mailto:julianarosteguichar@gmail.com) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://julianarosteguichar-cell.github.io/en.html)
+>> /Border [ 0 0 0 ] /Rect [ 506 722 540.846 734.5 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [352 748.89 394.0 761.89] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/julianarosteguichar/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://julianarosteguichar-cell.github.io/en.html#projects)
+>> /Border [ 0 0 0 ] /Rect [ 467 454.5 493.9466 467.2 ] /Subtype /Link /Type /Annot
+>>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [419 748.89 454.2 761.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/julianarosteguichar-cell) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/julianarosteguichar-cell/ventas-powerbi)
+>> /Border [ 0 0 0 ] /Rect [ 525.6699 454.5 558 467.2 ] /Subtype /Link /Type /Annot
+>>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [487 748.89 527.8 761.89] /Border [0 0 0] /A << /S /URI /URI (https://julianarosteguichar-cell.github.io/en.html) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://julianarosteguichar-cell.github.io/proyectos/ecommerce/)
+>> /Border [ 0 0 0 ] /Rect [ 467 404.5 493.9466 417.2 ] /Subtype /Link /Type /Annot
+>>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [436.1 457.89 558.0 470.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/julianarosteguichar-cell/ventas-powerbi) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/julianarosteguichar-cell/data-engineering-platform)
+>> /Border [ 0 0 0 ] /Rect [ 525.6699 404.5 558 417.2 ] /Subtype /Link /Type /Annot
+>>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [380.2 403.89 558.0 416.89] /Border [0 0 0] /A << /S /URI /URI (https://fintech-analytics-julian.streamlit.app/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://fintech-analytics-julian.streamlit.app/)
+>> /Border [ 0 0 0 ] /Rect [ 467 354.5 493.9466 367.2 ] /Subtype /Link /Type /Annot
+>>
 endobj
 13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [435.3 349.89 558.0 362.89] /Border [0 0 0] /A << /S /URI /URI (https://retail-julian.streamlit.app/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/julianarosteguichar-cell/fintech-analytics)
+>> /Border [ 0 0 0 ] /Rect [ 525.6699 354.5 558 367.2 ] /Subtype /Link /Type /Annot
+>>
 endobj
 14 0 obj
-<< /Type /Annot /Subtype /Link /Rect [427.0 295.89 558.0 308.89] /Border [0 0 0] /A << /S /URI /URI (https://ai-data-julian.streamlit.app/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://retail-julian.streamlit.app/)
+>> /Border [ 0 0 0 ] /Rect [ 467 304.5 493.9466 317.2 ] /Subtype /Link /Type /Annot
+>>
 endobj
 15 0 obj
-<< /Type /Annot /Subtype /Link /Rect [423.6 241.89 558.0 254.89] /Border [0 0 0] /A << /S /URI /URI (https://precios-julian.streamlit.app/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/julianarosteguichar-cell/retail-intelligence-platform)
+>> /Border [ 0 0 0 ] /Rect [ 525.6699 304.5 558 317.2 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ai-data-julian.streamlit.app/)
+>> /Border [ 0 0 0 ] /Rect [ 467 254.5 493.9466 267.2 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/julianarosteguichar-cell/ai-data-assistant)
+>> /Border [ 0 0 0 ] /Rect [ 525.6699 254.5 558 267.2 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://precios-julian.streamlit.app/)
+>> /Border [ 0 0 0 ] /Rect [ 467 204.5 493.9466 217.2 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/julianarosteguichar-cell/sistema-precios-demo)
+>> /Border [ 0 0 0 ] /Rect [ 525.6699 204.5 558 217.2 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
+  14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R ] /Contents 24 0 R /MediaBox [ 0 0 595 842 ] /Parent 23 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+21 0 obj
+<<
+/PageMode /UseNone /Pages 23 0 R /Type /Catalog
+>>
+endobj
+22 0 obj
+<<
+/Author (anonymous) /CreationDate (D:20261227204904-03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261227204904-03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Juli\341n Arosteguichar | Data & Business Intelligence Analyst) /Trapped /False
+>>
+endobj
+23 0 obj
+<<
+/Count 1 /Kids [ 20 0 R ] /Type /Pages
+>>
+endobj
+24 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2844
+>>
+stream
+Gau0F?$G$]&q/*0R$ZrOHaG=1IS"IYfLhmhEP.UKgH?o;&.)"..8hHW46j$<"[L4NU21NtMGG4K,_3_hcCI&7"Q\SjYeRM%dAo;+r&UL$dJT#VaGX_\7?dNTcOYX^%ET"I%u\P>6'*EJe]SaTL8N@[i_`CELh]5"5J?P1GMa?.Ys0.i2tY!"@o(FkpA+3Fa2<R.>YC#U7m%j3hJU-uQiV3nZ$$-5m'hFO`)>WNOR;rGfAHnOn3G@s/kt`sq3q<Q92inB@2+q_Xt-?fZB<gtf0@^]&"<N/->4e+gqd@+E,R2cMI^7a]&]=/97#,:=UM!=>&$nKE[f.)d(&/U<bWcS)1QS5H<$7&JL)birdEllgf0?/VH;5BD$t%<`R_P,n+9+(%n6`?+UcQZ%hk8K#E/aAN,c$>;-&RoZ5.0T?be-C97G)g5/@u/`5cVd>OD595n`UOq#g'I-/Wq>^QrXf$SSR3H]&o7ZYZOKhCtf,B:MBbhuT6m&3.YG0TL;l?HMbEjO<\c`jemsQn\5'5p)C\YbJJbNRVm9`RjKrA#p[Z.je+8L;a')2K#Nuhc5B3^2AiJk'Ree_^P?1('Kfhfbb1feBnMc:bkY60t6UY:Tl*lVKaQL0M2q-@EcN"hCud<e/:(M4g<k+;W%48MNZ%R=Mb=j4EF>,mQ.,Iei1TFP.CXc8JB4i&!?rfBuM.snO?SqY!l*T>%Y'F%S2lrLom]6&he=;6]dSq#/1rZOG`J+ReWUl1o@"KW]*q;)(7!\`[MEs0,e!S0_+H"nGL"[,dHNmHm:SE0Jm@#bdgn/.UM:qoSREfM.-S1en\,qOr'nt?Rp2+_r9/2mS;8LTWWQ`:MX:o$V^p#E[d5sJ6Pg&7)Z13s*]Co.ntK-RG:Obf,$qE,D`TE$Sb@lT]*ptJAgps)9g#mg+pEm6uMtA6;2;`lhLBU4G]`cJAo9d"qJ2b3Turm1eLXKHtUBoa=K<59iqHZ$3`P?FerTn_0;UKmWM@ogf_Cf>>3B/CdiE-XidZBQ<X2n+.7u^6"WH3q!eWM9qXPO&W6FB=/1+s/mbGp6C!rp#lT>CqkP_RR/M[WH';qnM?!eGF/5c%J<U8<&I7k['=!H6h]1"p<A"Vi-:"qJdk2F2U?KIfcU]ot8@qF#nL:hqZ(R_h"G:AQ8Kr6m!`UAJ#;?FHq9h@Mhk8#]rLN_c^Rs^D2e#=*1^'L`<=V94JsVK&F"/Z2S'R-nY?EY;TT/KTF#Pq<iB`=I=^#hchb51t*lUH;%0=qe\"fblp>f^1$;q-NSu\+fg=c(8CK-bUdt4X`'_d(s*JSu(3Xf1^]*tsbgC>RO2M0LH,8XLe3dtt')=Fk7ap:93!5S2[/>RH7C;[MrcipA^#1YB8]*Q6t^:bP_Xg`)>@>:_AoVWf(m8'AALdG.MeFKdq%qCkh)kjWZ$!h8U1cVkHma*JLC>'('M-FFBj^&)V_NGt@qYmXr*d^S?;*&NA#eflRjC1<ZKuND.fCQJ8q=K7ka7Ji+M3=:Gdf@*&#2Tp.%[dq^4-V3>CMW,[_f&87;;@`=N#2!;97sH1WB1Y0o=n6*0aQRA'tDB5;B+A;>4b^oO-$hg%-.JcG(RRa3M::d0I:>0J<SAoc^nXcs5$Rf(94)_oFKFqh^&]+Lp_CdC-gLA>Zd34<as;o:U:&"qAo4F<<I7"[9?s:E!RCo%s;$57jM:lqLK\hLhu.o&nJ@_9Fd^WkTF=Glp#_O?\tAnD8\mqWL11_neV-EM7n3d.@2NbRaM=[NWL'!QD$QdO_\J[!ZC\P%+"Bo]Y?h+ToDXS"?h[s:r5rC;0(4QrfHQ?J9:gM8G>nM\pm2FLSH5m\*=N0*O5\bq?/6\.[rS$@NfaoYQ3@<!!>?8Let[k'Q4UMqtO:EL>qUl&%n#"P6s)>HcCBa<i#OX)kHU$:u+^ELBQ\n9k,]cg3O5P;=L\&?aR'626RRnAYgho2MK@KC9nN-G6ij`_L$.<**0K_OG5s`%Jo#i,TiV?jMTG<5!147LO1;MjLQck6j(3+Lfsi#[2/(fksH<0C[*,Y)hm@5_$dtV'F`Deg'q`cD`Q=S5FqjTIF`!.h@6h#DsF"Ld^Ton(W)SKg+'DPjb(br?GQ+:.3<iVo8_C>X`f,!h=o4[i<cS,SrqR@doegr-`aR:<mTMI9F`[5-$*qn!CTU8C"N)7`DP75$@VF9<hYUnb9KsbfRi"dGupdM*74]g\;X`_)T_@DX[LE'>%4\)dM6\+`U!q1n^2$>hH?<7(i)5[X&[0^oGRFtrm?R!Agaf>4!RD)doi-1PGQqR9*;elUB+o^*Jho&CVG@I-1EH=Whk:7U?ablZIS(9MG,,PT2f$1/Xtd$/PZ&u.28NfK^>2+=j,9U8PQ'Z/%G##<(;QifVFs&gNJ6.*OJk&YP:,>]d'Tt'A@<I98-WJX/b@oh'Wak4!RV/dtsNaPGj+H7'5OU'Y/"Y)PX8OK8)O(mb1Z5=4t9@M(B5B7H%-.cg"+?%+di4GhUTTD;@BuDYp<qTVZ@tLR+7#f*f-*W^aPD#U`-VX?fVIq?1fjH>c!XG^DTe(gk\WfBLi9m-&X;d0S@Q'N6=7&>dt)$dAL#?Jh(Q@Fr/@hV'!sFgJg8%`h[Kqc/pKYM/;?Mh0"""1k&Ik&'#--GRC"4Z"j@Ld>*_omX?.FgVr"!q&bIT4p"D)MoP:'U:TF$Jq.'c`8X6F:1u0psS9""!;Yk^<,JT(ZY>`rAD9aX7>kPho9R]`ud?o0!U3"g\tN2!'bkp-bP(`Ps`<onf;s\Y!js'?/"4[s06",Z:5P<`p#]!AFe)uS[.f7nCZU_f;MOf"O-p)WE*nN,L:.@&IO[m\L_]4Dg?[!2e#q.*W~>endstream
 endobj
 xref
-0 16
+0 25
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000327 00000 n 
-0000000424 00000 n 
-0000000526 00000 n 
-0000006580 00000 n 
-0000006738 00000 n 
-0000006908 00000 n 
-0000007073 00000 n 
-0000007246 00000 n 
-0000007429 00000 n 
-0000007601 00000 n 
-0000007762 00000 n 
-0000007924 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000496 00000 n 
+0000000681 00000 n 
+0000000862 00000 n 
+0000001050 00000 n 
+0000001250 00000 n 
+0000001449 00000 n 
+0000001654 00000 n 
+0000001865 00000 n 
+0000002054 00000 n 
+0000002257 00000 n 
+0000002435 00000 n 
+0000002649 00000 n 
+0000002828 00000 n 
+0000003031 00000 n 
+0000003210 00000 n 
+0000003416 00000 n 
+0000003733 00000 n 
+0000003803 00000 n 
+0000004119 00000 n 
+0000004180 00000 n 
 trailer
-<< /Size 16 /Root 1 0 R >>
+<<
+/ID 
+[<1019237b56ad2552e35bf2349d5dd3a2><1019237b56ad2552e35bf2349d5dd3a2>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 22 0 R
+/Root 21 0 R
+/Size 25
+>>
 startxref
-8086
+7116
 %%EOF
