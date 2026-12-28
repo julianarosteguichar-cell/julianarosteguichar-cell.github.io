@@ -1,0 +1,21 @@
+name: Check public demo links
+on:
+  schedule:
+    - cron: "24 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check_links.py
+      - name: Publish latest link check
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add status.json
+          git commit -m "Refresh demo link status"
+          git push
