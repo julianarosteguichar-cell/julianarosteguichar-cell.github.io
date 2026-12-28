@@ -29,3 +29,5 @@ article.lead{border-top:4px solid #008876}
 #lab button[aria-pressed=true]{color:#081d36;background:#69f1cd}
 #lab output{display:block;color:#81efda;font-weight:650;margin-top:12px;white-space:pre-line}
 @media(max-width:760px){.split,.story{grid-template-columns:100%;gap:14px}.case nav{margin-bottom:30px}.case video{border-radius:6px}.duo{font-size:12px}.duo strong{font-size:22px}}
+.grid article.wide{margin:0}
+.grid:has(article[hidden]) article:not([hidden]):not(.wide){grid-column:1/-1}

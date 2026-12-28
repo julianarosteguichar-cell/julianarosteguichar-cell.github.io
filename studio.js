@@ -10,7 +10,7 @@ if(!lab){
  for(const el of document.querySelectorAll('.health')){
  let state=data[el.dataset.id]
  el.dataset.state=state
- el.textContent=(state==='ok'?t('Enlace activo','Link responded'):state==='sleep'?t('En pausa','Asleep'):t('Revisar enlace','Check link'))+' · '+date.toLocaleString(t('es-AR','en-US'),{dateStyle:'short',timeStyle:'short'})
+ el.textContent=(state==='ok'?t('Demo verificada','Demo verified'):state==='sleep'?t('En pausa','Asleep'):t('Revisar enlace','Check link'))+' · '+date.toLocaleString(t('es-AR','en-US'),{dateStyle:'short',timeStyle:'short'})
  }
  }).catch(()=>{})
  return

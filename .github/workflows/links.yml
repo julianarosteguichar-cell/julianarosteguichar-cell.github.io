@@ -8,9 +8,11 @@ permissions:
 jobs:
   links:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install playwright==1.66.1
+      - run: python3 -m playwright install --with-deps chromium --only-shell
       - run: python3 check_links.py
       - name: Publish latest link check
         run: |
@@ -19,3 +21,4 @@ jobs:
           git add status.json
           git commit -m "Refresh demo link status"
           git push
+
