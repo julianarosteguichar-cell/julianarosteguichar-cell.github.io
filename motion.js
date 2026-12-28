@@ -71,12 +71,17 @@ const obs=new IntersectionObserver(entries=>entries.forEach(e=>{
  obs.unobserve(e.target)
 }),{threshold:.06})
 document.querySelectorAll('article,.chart,.copy,#experience,footer').forEach(el=>obs.observe(el))
+const now=new Date()
+const years=now.getFullYear()-2016-(now.getMonth()<11?1:0)
+one('#years').textContent=years
 if(!reduced.matches){
  const start=performance.now()
  function count(t){
  const f=1-(1-Math.min(1,Math.max(0,t-start)/1050))**3
  one('aside>strong').textContent=fmt(30000*f)+'–'+fmt(50000*f)
  one('.duo strong').textContent='~'+fmt(20*f)
+ one('.duo div:nth-child(2) strong').textContent=String(Math.round(6*f)).padStart(2,'0')
+ one('#years').textContent=Math.round(years*f)
  if(f<1)requestAnimationFrame(count)
  }
  requestAnimationFrame(count)
