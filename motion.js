@@ -80,7 +80,7 @@ if(!reduced.matches){
  const f=1-(1-Math.min(1,Math.max(0,t-start)/1050))**3
  one('aside>strong').textContent=fmt(30000*f)+'–'+fmt(50000*f)
  one('.duo strong').textContent='~'+fmt(20*f)
- one('.duo div:nth-child(2) strong').textContent=String(Math.round(6*f)).padStart(2,'0')
+ one('.duo div:nth-child(2) strong').textContent=String(Math.round(7*f)).padStart(2,'0')
  one('#years').textContent=Math.round(years*f)
  if(f<1)requestAnimationFrame(count)
  }

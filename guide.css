@@ -1,0 +1,29 @@
+.portfolio-guide{margin:0 auto 38px;padding:22px 26px;background:#e6f1f6;border-radius:16px;color:#081d36}
+.portfolio-guide summary,.notes summary,.timeline summary{cursor:pointer;font-weight:700;font-size:18px}
+.portfolio-guide summary{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.portfolio-guide summary:after,.notes summary:after{content:"+";font-size:24px;float:right}
+.portfolio-guide[open] summary:after,.notes details[open] summary:after{content:"−"}
+.portfolio-guide form,.portfolio-guide .choices,.shortcuts{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:15px 0}
+.portfolio-guide input{flex:1;min-width:120px;padding:12px 14px;border-radius:9px;font:inherit;background:white;color:#081d36;border:1px solid #a8baca}
+.portfolio-guide button,.shortcuts a{color:#0c5362;padding:9px 13px;background:white;border:1px solid #acc5cd;border-radius:9px;font-size:14px;text-decoration:none;font-weight:600}
+.portfolio-guide button:hover,.shortcuts a:hover{background:#c3f6eb}
+.portfolio-guide form button{background:#006b63;color:white;padding:13px}
+.portfolio-guide a,.notes a,.timeline a{color:#00625f;text-decoration:underline;text-underline-offset:4px}
+.portfolio-guide p,.notes p,.timeline p{color:inherit;line-height:1.7;margin:12px 0;max-width:80ch}
+.portfolio-guide #reply:not(:empty){border-left:3px solid #00a78e;padding-left:16px;margin:15px 0}
+.dark .portfolio-guide,.dark .notes details,.dark .timeline details{background:#102741;color:#ecf5ff}
+.dark .portfolio-guide a,.dark .notes a,.dark .timeline a{color:#75f1d5}
+#pricing-ml{background:#0b2541;color:white;border:1px solid #355571}
+#pricing-ml p,#pricing-ml h3{color:#f0f7ff}
+#pricing-ml small,#pricing-ml .tech,#pricing-ml a:not(.study){color:#75f1d5}
+#projects #pricing-ml .study{color:#081d36;background:#69f1cd}
+#pricing-ml .shot img{width:100%;aspect-ratio:1.61;object-fit:cover;object-position:top}
+.timeline,.notes{margin:38px 0;scroll-margin-top:35px}
+.timeline details,.notes details{padding:22px;background:white;border:1px solid #93a7b85e;border-radius:14px;margin:12px 0}
+.timeline details{border-left:4px solid #0a9b89}
+.notes summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.notes summary small{display:block;margin-bottom:6px}
+.notes code{display:block;padding:14px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere;background:#081d36;color:#8cf4df;margin:16px 0}
+.shortcut-block{margin:-6px 0 24px}.shortcuts a{border-radius:40px}
+#projects .picker{flex-wrap:wrap}
+@media(max-width:650px){.portfolio-guide,.timeline details,.notes details{padding:16px}.portfolio-guide summary,.notes summary,.timeline summary{font-size:16px}.shortcuts a{font-size:13px}.portfolio-guide form button{width:100%}}

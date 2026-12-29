@@ -1,6 +1,6 @@
 (()=>{
  const projects=[...document.querySelectorAll('.feature,article')]
- const tags=['pricing','bi pricing','bi etl sql','sql','etl sql pricing','sql']
+ const tags=['pricing','ml pricing sql','bi pricing','bi etl sql','sql','etl sql pricing','sql']
  const buttons=[...document.querySelectorAll('.picker button')]
  for(const b of buttons)b.onclick=()=>{
    for(const x of buttons)x.setAttribute('aria-pressed',String(x===b))
